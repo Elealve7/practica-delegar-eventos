@@ -15,7 +15,7 @@ services:
       - site:/site
   web:
     image: nginx:alpine
-    container:name: ejemplo-despliegue-js
+    container_name: ejemplo-despliegue-js
     restart: unless-stopped
     ports:
       -8080:80
