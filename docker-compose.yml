@@ -21,7 +21,7 @@ services:
       -8080:80
     depends_on:
       git-sync:
-        condition: service_completed_succesfully
+        condition: service_completed_successfully
     volumes:
       - ./src:/usr/share/nginx/html:ro
       - site:/usr/share/nginx/html:ro
